@@ -48,9 +48,9 @@ st.markdown("""
 """, unsafe_allow_html=True)
 
 # API Configuration
-OPENAI_API_KEY = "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"
-GOOGLE_API_KEY = "AIzaSyBBfKHhsP9ei1zp7XbjLXIpmydL4kp2BM4"
-SEARCH_ENGINE_ID = "b5e3a884f68b44400"  # Default search engine ID
+OPENAI_API_KEY = ""
+GOOGLE_API_KEY = ""
+SEARCH_ENGINE_ID = ""  # Default search engine ID
 
 # Initialize APIs
 openai_client = OpenAI(api_key=OPENAI_API_KEY)
